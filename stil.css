@@ -1,0 +1,28 @@
+:root { color-scheme: dark; --canvas: #0b0b0d; --surface: #151518; --line: #2e2e35; --text: #f4f4f6; --muted: #a0a0ab; --weich: #c4c4cc; --rand: clamp(1.25rem, 5vw, 4rem); }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--canvas); color: var(--text); font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; overflow-wrap: break-word; }
+header, main, footer { max-width: 62rem; margin: 0 auto; padding-inline: var(--rand); }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1.5rem; padding-block: 1rem; }
+a { color: inherit; text-underline-offset: .2em; }
+.marke { display: flex; align-items: center; gap: .65rem; min-height: 44px; font-weight: 700; font-size: 1.15rem; text-decoration: none; }
+.marke img { width: 30px; height: auto; display: block; }
+nav { display: flex; flex-wrap: wrap; gap: 0 .35rem; margin-inline: -.65rem; }
+nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .65rem; color: var(--muted); text-decoration: none; }
+nav a:hover, nav a[aria-current] { color: var(--text); }
+main { padding-block: clamp(2rem, 6vw, 4.5rem) 4rem; }
+h1 { font-size: clamp(2.4rem, 6.5vw, 4.4rem); line-height: 1.03; letter-spacing: -.035em; margin: 0 0 1.25rem; text-wrap: balance; }
+h2 { font-size: 1.35rem; line-height: 1.25; letter-spacing: -.01em; margin: 0; }
+p, ul, address { margin: 0; max-width: 42rem; font-style: normal; text-wrap: pretty; }
+.kurz { font-size: 1.2rem; line-height: 1.5; }
+section { display: grid; gap: .8rem 3rem; padding-block: 2rem; border-top: 1px solid var(--line); }
+section:first-of-type { margin-top: 2.5rem; }
+section > div { display: grid; gap: .8rem; color: var(--weich); }
+ul { padding-left: 1.2rem; }
+li + li { margin-top: .35rem; }
+strong { color: var(--text); }
+footer { border-top: 1px solid var(--line); padding-block: 1.75rem 3rem; color: var(--muted); font-size: .95rem; }
+:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; border-radius: 8px; }
+mark { background: #ffd23f; color: #0b0b0d; padding: 0 .25em; border-radius: 4px; }
+@media (min-width: 52rem) { section { grid-template-columns: 15rem 1fr; } }
+@media print { :root { color-scheme: light; --canvas: #fff; --text: #000; --weich: #222; --muted: #444; --line: #bbb; } nav { display: none; } }

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Welche Daten die App LuTT speichert, wohin sie gehen und wie du sie löschen lässt.">
+<title>Datenschutz der App LuTT</title>
+<link rel="icon" href="logo.webp" type="image/webp">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header>
+  <a class="marke" href="index.html"><img src="logo.webp" width="560" height="694" alt="">LuTT</a>
+  <nav aria-label="Seiten"><a href="index.html" aria-current="page">Datenschutz</a><a href="hilfe.html">Hilfe</a><a href="impressum.html">Impressum</a></nav>
+</header>
+<main>
+  <h1>Datenschutz in LuTT</h1>
+  <p class="kurz">LuTT braucht kein Konto, zeigt keine Werbung und verfolgt niemanden. Daten über das Internet speichern wir nur, wenn du mit einem Code gemeinsam mit anderen an einer Show baust.</p>
+  <section>
+    <h2>Wer verantwortlich ist</h2>
+    <div>
+      <address><mark>[NAME]</mark><br><mark>[ANSCHRIFT]</mark><br><mark>[E-MAIL]</mark></address>
+      <p>An diese Adresse kannst du dich mit allen Fragen zu deinen Daten wenden.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Was auf deinem Gerät bleibt</h2>
+    <div>
+      <p>Deine Einstellungen, deine Cuelisten und Abläufe und die letzten fünf Durchsagen, die du eingetippt hast, liegen auf deinem Gerät. Sie können auch in seinem Backup stecken.</p>
+      <p>Falls du Passwörter für die Haustechnik oder den Beamer einträgst, liegen sie im Schlüsselbund dieses Geräts. Dort liegt auch eine zufällige Nummer, an der LuTT-Server das Gerät wiedererkennen. Sie bleibt erhalten, wenn du die App löschst und neu lädst.</p>
+    </div>
+  </section>
+  <section>
+    <h2>In der Aula</h2>
+    <div>
+      <p>Dort verbindet sich die App im Netz der Schule mit einem PC, der sogenannten Zentrale, oder direkt mit den Geräten. Die Zentrale speichert den Namen deines Geräts, seine zufällige Nummer, wann es zuletzt verbunden war und die Shows, die ihr anlegt. Das bleibt auf dem PC. Wer die Zentrale betreut, sieht die Liste der Geräte und kann einzelne trennen, sperren oder auf Zuschauen stellen.</p>
+      <p><strong>Mikrofon:</strong> Wenn du eine Durchsage sprichst, geht deine Stimme live an die Zentrale und auf die Lautsprecher. Sie wird nicht aufgenommen. In Demo/Planen verlässt der Ton das Gerät nicht, du siehst nur den Pegel.</p>
+      <p><strong>Kameras der Aula:</strong> Die App kann ihr Bild zeigen, und darauf können Menschen zu sehen sein. LuTT speichert diese Bilder nicht.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Wenn ihr gemeinsam an einer Show baut</h2>
+    <div>
+      <p>Dafür gibt es einen Server im Internet. Er bekommt erst dann etwas, wenn du „Andere einladen“ antippst oder einen Code eingibst. Gespeichert werden:</p>
+      <ul>
+        <li>der Name deines Geräts. Ab Werk ist das „iPad“ oder „iPhone“, unter Einstellungen, Erweitert änderst du ihn. Deinen echten Namen brauchst du dort nicht einzutragen.</li>
+        <li>die zufällige Nummer deines Geräts, eine Prüfsumme seines Zugangsschlüssels und der Zeitpunkt der letzten Verbindung</li>
+        <li>eure Cuelisten, Abläufe und der Bühnenaufbau</li>
+        <li>welche Show gerade läuft und wie Scheinwerfer, Vorhänge und Lampen in eurer gemeinsamen Ansicht stehen</li>
+      </ul>
+      <p>Alle mit demselben Code sehen, was ihr baut, wer gerade verbunden ist und welche Cueliste offen ist. Wer den Server betreut, kann die Daten ebenfalls sehen.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Lichtshows und Musik nachladen</h2>
+    <div>
+      <p>Wenn du Demo/Planen öffnest, fragt die App denselben Server nach neuen Lichtshows und freier Musik, danach alle zehn Minuten. Dabei wird deine IP-Adresse übertragen, sonst nichts über dich.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Kamera, Mikrofon, Netzwerk</h2>
+    <div>
+      <p>Die Kamera deines Geräts brauchst du nur, wenn du die Zentrale über ihren QR-Code verbindest. Es entsteht kein Foto. Das Mikrofon ist nur für Durchsagen da, das lokale Netzwerk für die Verbindung in der Aula. Alle drei Erlaubnisse kannst du ablehnen oder später in den iOS-Einstellungen zurücknehmen. Demo/Planen läuft auch ohne sie.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Server und Dienstleister</h2>
+    <div>
+      <p>Der Server ist ein Raspberry Pi, den wir selbst betreiben. Verbindungen dorthin laufen verschlüsselt über Cloudflare. Cloudflare verarbeitet dabei IP-Adressen und kann übertragene Daten technisch lesen. Der Konzern sitzt in den USA und nimmt nach eigenen Angaben am EU-U.S. Data Privacy Framework teil. Mehr dazu in der <a href="https://www.cloudflare.com/de-de/privacypolicy/">Datenschutzerklärung von Cloudflare</a>.</p>
+      <p>Gegen das Ausprobieren von Codes und Schlüsseln merkt sich unser Server IP-Adressen von Fehlversuchen und von neuen Einladungen. Sie stehen nur im Arbeitsspeicher und sind spätestens nach einem Neustart weg.</p>
+      <p>Diese Webseite liegt bei GitHub Pages. GitHub verarbeitet beim Aufruf deine IP-Adresse, siehe <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>. Die App selbst lädst du bei Apple, dafür gelten Apples Regeln.</p>
+      <p>Wir verkaufen keine Daten und geben sie nicht für Werbung weiter.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Warum wir das dürfen</h2>
+    <div>
+      <p>Wir verarbeiten die Daten, damit die Funktion läuft, die du selbst eingeschaltet hast, und um den Server vor Missbrauch zu schützen. Rechtsgrundlage ist unser berechtigtes Interesse daran (Art. 6 Abs. 1 Buchstabe f DSGVO). <mark>[RECHTSGRUNDLAGE MIT DER SCHULE PRÜFEN]</mark></p>
+    </div>
+  </section>
+  <section>
+    <h2>Wie lange, und wie du löschst</h2>
+    <div>
+      <p>Gemeinsame Shows und die Gerätenamen darin bleiben gespeichert, bis wir sie löschen. „Nicht mehr mitmachen“ trennt dein Gerät und löscht nichts auf dem Server.</p>
+      <p>Soll etwas weg, schreib an <mark>[E-MAIL]</mark> und nenne den Code der Show oder den Namen deines Geräts. Auf deinem Gerät löschst du Cuelisten und Abläufe in der App oder alles zusammen mit der App. Die zufällige Nummer im Schlüsselbund bleibt dabei zurück.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Deine Rechte</h2>
+    <div>
+      <p>Du kannst Auskunft über deine Daten verlangen, sie berichtigen, löschen, einschränken oder dir geben lassen, und du kannst der Verarbeitung widersprechen. Außerdem kannst du dich bei einer Datenschutzbehörde beschweren, zum Beispiel bei der deines Bundeslandes: <mark>[AUFSICHTSBEHÖRDE]</mark></p>
+      <p>Bist du unter 16, frag am besten deine Eltern oder die AG-Leitung, bevor du deinen Namen in die App schreibst.</p>
+    </div>
+  </section>
+</main>
+<footer>LuTT ist eine App der Licht- und Tontechnik-AG einer Schule. Stand: 26. Dezember 2026</footer>
+</body>
+</html>
